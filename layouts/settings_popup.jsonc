@@ -1,0 +1,31 @@
+{
+    "settings_popup": {
+        "type": "array",
+        "orientation": "vertical",
+		"background": "#000000",
+        "content": [
+            {
+                "type": "group",
+                "margin": "0, 0",
+                "header": "Tracking Settings",
+                "content": [
+                    {
+                        "type": "array",
+                        "orientation": "horizontal",
+                        "margin": "0, 0",
+                        "content": [
+                            {
+                                "type": "itemgrid",
+                                "rows": [
+                                    [
+                                        "OPTN_Keys"
+                                    ]
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,301 @@
+[
+  //more info: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#items
+  {
+    "name": "Spirit: Boiler City",
+    "type": "toggle",
+    "img": "images/items/S_L01.png",
+    "codes": "splv01"
+  },
+  {
+    "name": "Spirit: Slowroast Sewer",
+    "type": "toggle",
+    "img": "images/items/S_L02.png",
+    "codes": "splv02"
+  },
+  {
+    "name": "Spirit: Cinnamon Springs",
+    "type": "toggle",
+    "img": "images/items/S_L03.png",
+    "codes": "splv03"
+  },
+  {
+    "name": "Spirit: Bomb Candy Mines",
+    "type": "toggle",
+    "img": "images/items/S_L04.png",
+    "codes": "splv04"
+  },
+  {
+    "name": "Spirit: The Big Bath",
+    "type": "toggle",
+    "img": "images/items/S_L05.png",
+    "codes": "splv05"
+  },
+  {
+    "name": "Spirit: Concrete Jungle",
+    "type": "toggle",
+    "img": "images/items/S_L06.png",
+    "codes": "splv06"
+  },
+  {
+    "name": "Spirit: Pinball Mire",
+    "type": "toggle",
+    "img": "images/items/S_L07.png",
+    "codes": "splv07"
+  },
+  {
+    "name": "Spirit: The Mad Mall",
+    "type": "toggle",
+    "img": "images/items/S_L08.png",
+    "codes": "splv08"
+  },
+  {
+    "name": "Spirit: Crimson Factory",
+    "type": "toggle",
+    "img": "images/items/S_L09.png",
+    "codes": "splv09"
+  },
+  {
+    "name": "Spirit: The Mysterious Glasshouse",
+    "type": "toggle",
+    "img": "images/items/S_L10.png",
+    "codes": "splv10"
+  },
+  {
+    "name": "Spirit: Devilled Gardens",
+    "type": "toggle",
+    "img": "images/items/S_L11.png",
+    "codes": "splv11"
+  },
+  {
+    "name": "Spirit: Hell Manor",
+    "type": "toggle",
+    "img": "images/items/S_L12.png",
+    "codes": "splv12"
+  },
+  {
+    "name": "Boss Spirit: Brawlbuster",
+    "type": "toggle",
+    "img": "images/items/S_B01.png",
+    "codes": "spbs01"
+  },
+  {
+    "name": "Boss Spirit: Jewel Ghoul",
+    "type": "toggle",
+    "img": "images/items/S_B02.png",
+    "codes": "spbs02"
+  },
+  {
+    "name": "Boss Spirit: Tallbuster",
+    "type": "toggle",
+    "img": "images/items/S_B03.png",
+    "codes": "spbs03"
+  },
+  {
+    "name": "Boss Spirit: Freako Dragon",
+    "type": "toggle",
+    "img": "images/items/S_B04.png",
+    "codes": "spbs04"
+  },
+  {
+    "name": "Boss Spirit: Smallbuster",
+    "type": "toggle",
+    "img": "images/items/S_B05.png",
+    "codes": "spbs05"
+  },
+  {
+    "name": "Boss Spirit: Maulbuster",
+    "type": "toggle",
+    "img": "images/items/S_B06.png",
+    "codes": "spbs06"
+  },
+  {
+    "name": "Boss Spirit: Ring-A-Ding",
+    "type": "toggle",
+    "img": "images/items/S_B07.png",
+    "codes": "spbs07"
+  },
+  {
+    "name": "HP Beet Up",
+    "type": "consumable",
+    "img": "images/items/I_BeetUp.png",
+    "max_quantity": 1,
+    "increment": 1,
+    "decrement": 1,
+    "initial_quantity": 0,
+    "codes": "btup"
+  },
+  {
+    "name": "Level Key: Boiler City",
+    "type": "toggle",
+    "img": "images/items/keys/K_L01.png",
+    "codes": "klv01"
+  },
+  {
+    "name": "Level Key: Slowroast Sewer",
+    "type": "toggle",
+    "img": "images/items/keys/K_L02.png",
+    "codes": "klv02"
+  },
+  {
+    "name": "Level Key: Cinnamon Springs",
+    "type": "toggle",
+    "img": "images/items/keys/K_L03.png",
+    "codes": "klv03"
+  },
+  {
+    "name": "Level Key: Bomb Candy Mines",
+    "type": "toggle",
+    "img": "images/items/keys/K_L04.png",
+    "codes": "klv04"
+  },
+  {
+    "name": "Level Key: The Big Bath",
+    "type": "toggle",
+    "img": "images/items/keys/K_L05.png",
+    "codes": "klv05"
+  },
+  {
+    "name": "Level Key: Concrete Jungle",
+    "type": "toggle",
+    "img": "images/items/keys/K_L06.png",
+    "codes": "klv06"
+  },
+  {
+    "name": "Level Key: Pinball Mire",
+    "type": "toggle",
+    "img": "images/items/keys/K_L07.png",
+    "codes": "klv07"
+  },
+  {
+    "name": "Level Key: The Mad Mall",
+    "type": "toggle",
+    "img": "images/items/keys/K_L08.png",
+    "codes": "klv08"
+  },
+  {
+    "name": "Level Key: Crimson Factory",
+    "type": "toggle",
+    "img": "images/items/keys/K_L09.png",
+    "codes": "klv09"
+  },
+  {
+    "name": "Level Key: The Mysterious Glasshouse",
+    "type": "toggle",
+    "img": "images/items/keys/K_L10.png",
+    "codes": "klv10"
+  },
+  {
+    "name": "Level Key: Devilled Gardens",
+    "type": "toggle",
+    "img": "images/items/keys/K_L11.png",
+    "codes": "klv11"
+  },
+  {
+    "name": "Level Key: Hell Manor",
+    "type": "toggle",
+    "img": "images/items/keys/K_L12.png",
+    "codes": "klv12"
+  },
+  {
+    "name": "Level Key: Brawlbuster",
+    "type": "toggle",
+    "img": "images/items/keys/K_B01.png",
+    "codes": "kbs01"
+  },
+  {
+    "name": "Level Key: Jewel Ghoul",
+    "type": "toggle",
+    "img": "images/items/keys/K_B02.png",
+    "codes": "kbs02"
+  },
+  {
+    "name": "Level Key: Tallbuster",
+    "type": "toggle",
+    "img": "images/items/keys/K_B03.png",
+    "codes": "kbs03"
+  },
+  {
+    "name": "Level Key: Freako Dragon",
+    "type": "toggle",
+    "img": "images/items/keys/K_B04.png",
+    "codes": "kbs04"
+  },
+  {
+    "name": "Level Key: Smallbuster",
+    "type": "toggle",
+    "img": "images/items/keys/K_B05.png",
+    "codes": "kbs05"
+  },
+  {
+    "name": "Level Key: Maulbuster",
+    "type": "toggle",
+    "img": "images/items/keys/K_B06.png",
+    "codes": "kbs06"
+  },
+  {
+    "name": "Level Key: Ring-A-Ding",
+    "type": "toggle",
+    "img": "images/items/keys/K_B07.png",
+    "codes": "kbs07"
+  },
+  {
+    "name": "Level Key: Satan",
+    "type": "toggle",
+    "img": "images/items/keys/K_BSatan.png",
+    "codes": "kbsSatan"
+  },
+  {
+    "name": "Lime Trial Key: Shark Tank",
+    "type": "toggle",
+    "img": "images/items/keys/K_LT1.png",
+    "codes": "klt1"
+  },
+  {
+    "name": "Lime Trial Key: Life's a Beach",
+    "type": "toggle",
+    "img": "images/items/keys/K_LT2.png",
+    "codes": "klt2"
+  },
+  {
+    "name": "Lime Trial Key: Distilled Hill",
+    "type": "toggle",
+    "img": "images/items/keys/K_LT3.png",
+    "codes": "klt3"
+  },
+  {
+    "name": "Lime Trial Key: Rubble Rumble",
+    "type": "toggle",
+    "img": "images/items/keys/K_LT4.png",
+    "codes": "klt4"
+  },
+  {
+    "name": "Level Key: Bonny",
+    "type": "toggle",
+    "img": "images/items/keys/K_B08.png",
+    "codes": "kbs08"
+  },
+  {
+    "name": "Level Key: Kaz",
+    "type": "toggle",
+    "img": "images/items/keys/K_B09.png",
+    "codes": "kbs09"
+  },
+  {
+    "name": "Level Key: Emile",
+    "type": "toggle",
+    "img": "images/items/keys/K_B10.png",
+    "codes": "kbs10"
+  },
+  {
+    "name": "Level Key: The Computer",
+    "type": "toggle",
+    "img": "images/items/keys/K_B11.png",
+    "codes": "kbs11"
+  },
+  {
+    "name": "Level Key: Tag Team",
+    "type": "toggle",
+    "img": "images/items/keys/K_B12.png",
+    "codes": "kbs12"
+  }
+]

@@ -1,0 +1,8 @@
+[
+    {
+        "name": "Keys Enabled",
+        "type": "toggle",
+        "img": "images/options/O_Keys.png",
+        "codes": "OPTN_Keys"
+    }
+]

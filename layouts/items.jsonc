@@ -1,0 +1,109 @@
+{
+  // sets layouts for shadred items grids
+  // bigger example: https://github.com/Cyb3RGER/sm_ap_tracker/blob/main/layouts/items.json
+  "shared_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "array",
+        "orientation": "horizontal",
+        "margin": "0,0",
+        "content": [
+          {
+            "type": "itemgrid",
+            "item_margin": "10, 10",
+			"item_size": 50,
+            "h_alignment": "left",
+            "rows": [
+              [
+                "splv01",
+                "splv02",
+                "splv03",
+                "splv04"
+              ],
+              [
+                "splv05",
+                "splv06",
+                "splv07",
+                "splv08"
+              ],
+              [
+                "splv09",
+                "splv10",
+                "splv11",
+                "splv12"
+              ],
+              [
+                "spbs01",
+                "spbs02",
+                "spbs03",
+                "spbs04"
+              ],
+              [
+                "spbs05",
+                "spbs06",
+                "spbs07",
+				"btup"
+              ]
+            ]
+          },
+		  {
+            "type": "itemgrid",
+            "item_margin": "10, 10",
+			"item_size": 75,
+            "h_alignment": "right",
+            "rows": [
+			  [
+                "klv01",
+                "klv02",
+                "klv03",
+                "klv04"
+              ],
+              [
+                "klv05",
+                "klv06",
+                "klv07",
+                "klv08"
+              ],
+              [
+                "klv09",
+                "klv10",
+                "klv11",
+                "klv12"
+              ],
+              [
+                "kbs01",
+                "kbs02",
+                "kbs03",
+                "kbs04"
+              ],
+              [
+                "kbs05",
+                "kbs06",
+                "kbs07",
+				"kbs12"
+              ],
+              [
+                "kbs08",
+                "kbs09",
+                "kbs10",
+				"kbs11"
+              ],
+              [
+                "klt1",
+                "klt2",
+                "klt3",
+				"klt4"
+              ],
+              [
+                "kbsSatan"
+              ]
+			]
+		  }
+        ]
+      }
+    ]
+  }
+}

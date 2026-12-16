@@ -1,0 +1,18 @@
+{
+  "name": "ANTONBLAST PopTracker",
+  "game_name": "ANTONBLAST",
+  "package_version": "0.0.1.0",
+  "package_uid": "antonblast_ap_tracker",
+  "platform": "pc",
+  "author": "RecksPants",
+  "min_poptracker_version": "0.25.9",
+  "target_poptracker_version": "0.32.0",
+  "variants": {
+    "var_itemsonly": {
+      "display_name": "Items Only",
+      "flags": [
+        "ap"
+      ]
+    }
+  }
+}
