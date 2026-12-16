@@ -4,4 +4,4 @@ Much like any other, either download the file from releases or download the curr
 
 ## IMPORTANT NOTES
 
-Currently this is just an item tracker, no locations are marked at all. Also, this is made for 1.0.1, if there's an update then this tracker will very likely not work.
+Currently this is just an item tracker, no locations are marked at all. Also, this is made for Antonblast Archipelago Version 1.0.1, if there's an update then this tracker will very likely not work.
